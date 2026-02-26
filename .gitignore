@@ -1,0 +1,31 @@
+# ================================
+# Potato Project - Alpha MVP .gitignore
+# ================================
+
+# === Python 缓存 ===
+__pycache__/
+*.pyc
+*.pyo
+
+# === 虚拟环境 ===
+venv/
+.env/
+
+# === 系统文件 ===
+.DS_Store
+Thumbs.db
+
+# === PyCharm ===
+.idea/
+*.iml
+
+# === PyTorch 模型: 忽略所有 .pth 文件，但允许特定的一个 ===
+checkpoints/*.pth
+!checkpoints/Potato_Alpha_MVP_best.pth
+
+# === 训练输出: 忽略 outputs_PMF 内容，但保留文件夹结构 ===
+train/outputs_PMF/*
+
+# === 数据集: 忽略所有数据，但允许 example.png ===
+data/debug/*
+!data/debug/example.png
